@@ -9,21 +9,21 @@ Multyverz maintains all nine public TypeScript SDKs, wire contracts, determinist
 
 Every isomorphic protocol and fairness package consumed by the Multyverz world host is also pinned as a content-addressed `.tgz` tarball so production builds and verification workers never depend on external registry uptime.
 
-## Package & component release matrix
+## Published package & component matrix
 
-The table below distinguishes currently live registry versions from the unified staged release audited in [`multyverz/packages`](https://github.com/multyverz/packages):
+All nine packages in [`multyverz/packages`](https://github.com/multyverz/packages) are published and live:
 
-| npm Package | Live npm | Staged npm | Live Bit Cloud | Staged Bit Cloud | Runtime Deps |
-| --- | --- | --- | --- | --- | --- |
-| `@multyverz/plugin-core` | `1.0.5` | `1.0.6` | npm only | npm only | `eventemitter3` (+ 1 optional host-meeting peer) |
-| `@multyverz/plugin-sdk` | `1.0.0` | `1.0.1` | npm only | npm only | `0` |
-| `@multyverz/plugin-server` | `1.1.2` | `1.1.3` | npm only | npm only | Express + S3/local + Convex |
-| `@multyverz/plugin-cli` | `1.0.1` | `1.1.0` | npm only | npm only | QuickJS-WASM + `esbuild` + workspace SDKs |
-| `@multyverz/multiplayer-protocol` | pending initial publish | `1.0.2` | `1.0.1` | `1.0.2` (`multyverz.multiplayer/multiplayer-protocol`) | `0` |
-| `@multyverz/multiplayer-rules-sdk` | pending initial publish | `1.0.2` | `1.0.1` | `1.0.2` (`multyverz.multiplayer/multiplayer-rules-sdk`) | `@multyverz/multiplayer-protocol` |
-| `@multyverz/multiplayer-plugin-adapter` | pending initial publish | `1.0.2` | `1.0.1` | `1.0.2` (`multyverz.multiplayer/multiplayer-plugin-adapter`) | `@multyverz/multiplayer-protocol` |
-| `@multyverz/fair-randomness` | pending initial publish | `1.0.2` | `1.0.1` | `1.0.2` (`multyverz.fairness/fair-randomness`) | `@noble/curves` (`bls12-381`) |
-| `@multyverz/combat` | pending initial publish | `1.0.0` | pending initial export | `1.0.0` (`multyverz.combat/combat`) | `0` |
+| npm Package | Live npm | Live Bit Cloud | Runtime Deps |
+| --- | --- | --- | --- |
+| `@multyverz/plugin-core` | `1.0.6` | npm only | `eventemitter3` (+ 1 optional host-meeting peer) |
+| `@multyverz/plugin-sdk` | `1.0.1` | npm only | `0` |
+| `@multyverz/plugin-server` | `1.1.3` | npm only | Express + S3/local + Convex |
+| `@multyverz/plugin-cli` | `1.1.0` | npm only | QuickJS-WASM + `esbuild` + workspace SDKs |
+| `@multyverz/multiplayer-protocol` | `1.0.2` | `1.0.2` (`multyverz.multiplayer/multiplayer-protocol`) | `0` |
+| `@multyverz/multiplayer-rules-sdk` | `1.0.2` | `1.0.2` (`multyverz.multiplayer/multiplayer-rules-sdk`) | `@multyverz/multiplayer-protocol` |
+| `@multyverz/multiplayer-plugin-adapter` | `1.0.2` | `1.0.2` (`multyverz.multiplayer/multiplayer-plugin-adapter`) | `@multyverz/multiplayer-protocol` |
+| `@multyverz/fair-randomness` | `1.0.2` | `1.0.2` (`multyverz.fairness/fair-randomness`) | `@noble/curves` (`bls12-381`) |
+| `@multyverz/combat` | `1.0.0` | `1.0.0` (`multyverz.combat/combat`) | `0` |
 
 ## Choosing the right stack
 
@@ -40,13 +40,13 @@ Published `@multyverz/*` packages install directly from the public npm registry:
 
 ```bash
 npm install @multyverz/plugin-sdk @multyverz/plugin-core
-# After the staged 1.0.2 / 1.0.0 unified release publishes to npm:
 npm install @multyverz/multiplayer-rules-sdk @multyverz/multiplayer-plugin-adapter @multyverz/fair-randomness @multyverz/combat
 ```
 
-Bit Cloud components (`multyverz.multiplayer/*` and `multyverz.fairness/fair-randomness` live at `1.0.1`, staged at `1.0.2` alongside `multyverz.combat/combat@1.0.0`) can also be imported into a Bit workspace or installed via `https://node-registry.bit.cloud`:
+Bit Cloud components (`multyverz.multiplayer/*@1.0.2`, `multyverz.fairness/fair-randomness@1.0.2`, and `multyverz.combat/combat@1.0.0`) can also be imported into a Bit workspace or installed via `https://node-registry.bit.cloud`:
 
 ```bash
 bit import multyverz.multiplayer/multiplayer-protocol
 bit import multyverz.fairness/fair-randomness
+bit import multyverz.combat/combat
 ```

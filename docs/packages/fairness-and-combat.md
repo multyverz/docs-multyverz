@@ -7,9 +7,9 @@ order: 4
 
 Multyverz maintains two specialized deterministic math packages in [`github.com/multyverz/packages`](https://github.com/multyverz/packages) targeting both **npm** and **Bit Cloud**: `@multyverz/fair-randomness` for cryptographic RNG and settlement auditing, and `@multyverz/combat` for frame-exact `60 Hz` fighting and sports collisions.
 
-## 1. `@multyverz/fair-randomness` (Live Bit `1.0.1`, Staged npm + Bit `1.0.2`)
+## 1. `@multyverz/fair-randomness` (`1.0.2`)
 
-* **Bit Cloud:** `multyverz.fairness/fair-randomness` (`1.0.1` currently live; `1.0.2` staged for unified npm + Bit release)
+* **npm & Bit Cloud:** `@multyverz/fair-randomness@1.0.2` and `multyverz.fairness/fair-randomness@1.0.2`
 * **Runtime Dependencies:** `@noble/curves` (`1.9.1`, used via `@noble/curves/bls12-381` for threshold `BLS12-381` `drand` signature checks; Ed25519, `SHA-256`, and `HMAC-SHA256` use native WebCrypto and pure TypeScript)
 * **License:** `Apache-2.0`
 
@@ -22,9 +22,9 @@ Implements the **Multyverz Provably Fair & Anti-Cheat Gaming Standard (`MVZ-PFG-
 
 ---
 
-## 2. `@multyverz/combat` (Staged npm + Bit `1.0.0`)
+## 2. `@multyverz/combat` (`1.0.0`)
 
-* **Bit Cloud:** `multyverz.combat/combat` (staged initial `1.0.0` release for npm and Bit Cloud)
+* **npm & Bit Cloud:** `@multyverz/combat@1.0.0` and `multyverz.combat/combat@1.0.0`
 * **Runtime Dependencies:** `0`
 * **License:** `Apache-2.0`
 

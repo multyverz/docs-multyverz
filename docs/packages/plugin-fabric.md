@@ -7,7 +7,7 @@ order: 2
 
 The **Multyverz Plugin Fabric** ([`github.com/multyverz/packages`](https://github.com/multyverz/packages)) provides the host bridge, guest iframe SDK, standalone registry server, and developer CLI for building and previewing interactive stage applications.
 
-## 1. `@multyverz/plugin-sdk` (Live npm `1.0.0`, Staged `1.0.1`)
+## 1. `@multyverz/plugin-sdk` (`1.0.1`)
 
 Runs inside a sandboxed plugin `<iframe>` and communicates with the host window exclusively over `_multyverz: true` `window.postMessage` envelopes validated against `window.parent`, captured `hostOrigin`, `pluginId`, and `viewId`. Zero runtime dependencies.
 
@@ -29,7 +29,7 @@ store.set('cursor', { x: 120, y: 80, by: self?.id })
 
 ---
 
-## 2. `@multyverz/plugin-core` (Live npm `1.0.5`, Staged `1.0.6`)
+## 2. `@multyverz/plugin-core` (`1.0.6`)
 
 Runs in the **host window** to load plugin definitions from a registry, mount origin-checked `W3PostMessageBridge` instances onto `HTMLIFrameElement` views, and replicate `StoreSyncManager` mutations across local views and remote participants.
 
@@ -57,7 +57,7 @@ await patchMeeting(meeting, {
 
 ---
 
-## 3. `@multyverz/plugin-server` (Live npm `1.1.2`, Staged `1.1.3`)
+## 3. `@multyverz/plugin-server` (`1.1.3`)
 
 Self-hosted Express registry and asset server (`createApp()`) backed by Convex metadata functions (`convex/`) and `LocalStorageAdapter` (`STORAGE_ADAPTER=local`) or `S3StorageAdapter` (`STORAGE_ADAPTER=s3` or `r2`).
 
@@ -66,7 +66,7 @@ Self-hosted Express registry and asset server (`createApp()`) backed by Convex m
 
 ---
 
-## 4. `@multyverz/plugin-cli` (Live npm `1.0.1`, Staged `1.1.0`)
+## 4. `@multyverz/plugin-cli` (`1.1.0`)
 
 Unified developer CLI (`plugin-cli` and `multyverz-plugin` binaries):
 

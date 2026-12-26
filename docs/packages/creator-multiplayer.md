@@ -7,7 +7,7 @@ order: 3
 
 The **Multyverz Creator Multiplayer Platform (`MVZ-CREATOR-MP-v1`)** ([`github.com/multyverz/packages`](https://github.com/multyverz/packages)) lets any parcel creator ship an authoritative multiplayer game without deploying servers, managing WebSockets, or trusting client browsers with hidden game state.
 
-* **Registry status:** `multyverz.multiplayer/{multiplayer-protocol,multiplayer-rules-sdk,multiplayer-plugin-adapter}` are currently live on Bit Cloud at `1.0.1` and staged at **`1.0.2`** for synchronized npm and Bit Cloud publication.
+* **Registry status:** `@multyverz/{multiplayer-protocol,multiplayer-rules-sdk,multiplayer-plugin-adapter}` and `multyverz.multiplayer/{multiplayer-protocol,multiplayer-rules-sdk,multiplayer-plugin-adapter}` are live at **`1.0.2`** on both npm and Bit Cloud.
 
 Every creator multiplayer release builds (`plugin-cli build`) **three verified files** in `dist/`, with the two runtime artifacts attested together by `dist/multiplayer.manifest.json` and Forge Gauntlet (`G-MP-01` through `G-MP-06`):
 1. **`dist/rules.bundle.mjs`** (`<= 512 KiB`, `<= 128 KiB` gzipped): Pure synchronous deterministic game rules executed inside an isolated **QuickJS-WASM** VM on the Multyverz authoritative `CreatorMatchRoom` cluster (`16 MiB` heap cap, `2 ms` CPU cap per call).
